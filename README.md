@@ -13,6 +13,7 @@ The Double Star Analysis Suite is a collection of Python-based scientific tools 
 | [Plotter](Plotter_README.md) | Visualization of historical relative astrometric measurements. |
 | [OrbitPlotter](OrbitPlotter_README.md) | Visualization of published orbital solutions. |
 | [HisTool](HisTool_README.md) | Historical astrometric fitting and dynamical analysis. |
+| [StarDataTool](StarDataTool_README.md) | Multi-catalogue stellar identification, cross-matching and astrophysical data retrieval. |
 
 ## Scientific application
 
